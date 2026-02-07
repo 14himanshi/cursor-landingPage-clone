@@ -1,0 +1,175 @@
+    body {
+        background-color: #050505;
+        color: white;
+        font-family: 'Inter', sans-serif;
+        margin: 0px;
+        padding: 0px;
+    }
+    .navbar {
+        border-bottom: 1px solid #222;
+        padding: 20px 60px;
+        height: 40px;
+    }
+
+    .nav-logo-img {
+        float: left;
+        width: 80px;
+        margin-top: 5px;
+    }
+    .nav-links {
+        text-align: center; 
+        margin-top: 8px;
+    }
+
+    .nav-links a {
+        color: #888;
+        text-decoration: none;
+        margin: 0 15px; 
+        font-size: 14px;
+    }
+
+    .nav-right {
+        float: right;
+        margin-top: -25px; 
+    }
+
+    .btn-signin {
+        background: none;
+        border: 1px solid #333;
+        color: white;
+        padding: 6px 15px;
+        border-radius: 20px;
+        cursor: pointer;
+        margin-right: 10px;
+    }
+
+    .btn-download-small {
+        background: white;
+        color: black;
+        border: none;
+        padding: 6px 15px;
+        border-radius: 20px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+        .hero {
+            padding-left: 120px;
+            padding-top: 100px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            width: 800px;
+        }
+        .hero-btn {
+            background: white;
+            color: black;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .screenshot-container {
+            background-color: #161616;
+            width: 1100px;
+            margin-top: 60px;
+            border-radius: 12px;
+            padding: 40px;
+            border: 1px solid #222;
+        }
+        .hero-main-img {
+            width: 100%;
+            border-radius: 5px;
+            border: 1px solid #333;
+        }
+        .trusted-section {
+            text-align: center;
+            padding: 100px 0;
+            color: #666;
+        }
+        .company-logo {
+            height: 25px;
+            margin: 0 25px;
+            filter: grayscale(1) brightness(0.7);
+        }
+        .feature-box {
+            width: 1100px;
+            margin: 0 auto;
+            padding: 80px 0;
+        }
+        .text-part {
+            width: 500px;
+            float: left;
+            padding-top: 40px;
+        }
+        .image-part-container {
+            width: 500px;
+            float: right;
+        }
+        .feature-img {
+            width: 100%;
+            border-radius: 10px;
+            border: 1px solid #222;
+        }
+
+        .cards-grid {
+            width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .small-card {
+            width: 320px;
+            height: 250px;
+            background: #0b0b0b;
+            border: 1px solid #222;
+            float: left;
+            margin: 15px;
+            padding: 20px;
+            text-align: left;
+        }
+        .card-icon {
+            width: 30px;
+            margin-bottom: 15px;
+        }
+        .testimonial-box {
+            width: 1100px;
+            margin: 100px auto;
+        }
+        .quote-card {
+            width: 500px;
+            border: 1px solid #222;
+            padding: 30px;
+            float: left;
+            margin-right: 30px;
+        }
+        .updates-list {
+            width: 900px;
+            margin: 0 auto;
+            border: 1px solid #222;
+            padding: 30px;
+        }
+        .footer {
+            background: #050505;
+            border-top: 1px solid #222;
+            padding: 80px 120px;
+            margin-top: 100px;
+        }
+        .footer-col {
+            float: left;
+            width: 250px;
+        }
+        .footer-col h4 {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .footer-col p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .clear {
+            clear: both;
+        }
